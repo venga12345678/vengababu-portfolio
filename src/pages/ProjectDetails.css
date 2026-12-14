@@ -1,0 +1,1257 @@
+
+/* ========================================
+   PROJECT DETAILS PAGE
+======================================== */
+
+.project-details-page {
+  min-height: 100vh;
+  background: #111111;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.project-details-page * {
+  box-sizing: border-box;
+}
+
+.pd-container {
+  width: calc(100% - 100px);
+  max-width: 1340px;
+  margin: 0 auto;
+}
+
+/* ========================================
+   REPEATING TEXT ANIMATION
+======================================== */
+
+.pd-reveal {
+  display: block;
+}
+
+.pd-reveal-inner {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+}
+
+.pd-heading-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 5px;
+}
+
+.pd-heading-line > .pd-reveal-inner {
+  display: block;
+  color: #ffffff;
+}
+
+/* ========================================
+   PROJECT HERO SECTION
+======================================== */
+
+.pd-hero {
+  padding: 150px 0 120px;
+  background: #111111;
+}
+
+.pd-hero-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.pd-hero-left {
+  min-width: 0;
+}
+
+/* CASE STUDY LABEL */
+
+.pd-section-label {
+  margin-bottom: 25px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.pd-section-label > .pd-reveal-inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pd-label-dot {
+  display: inline-block;
+  flex-shrink: 0;
+
+  width: 13px;
+  height: 13px;
+
+  border: 4px solid #00e9bd;
+  border-radius: 50%;
+}
+
+/* LARGE HERO HEADING */
+
+.pd-hero-heading {
+  font-size: clamp(72px, 8.2vw, 135px);
+  font-weight: 600;
+
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+
+  margin: 0;
+
+  color: #ffffff;
+}
+
+/* BREADCRUMB */
+
+.pd-breadcrumb {
+  padding-bottom: 15px;
+  font-size: 17px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: #aaaaaa;
+}
+
+.pd-breadcrumb a {
+  color: #00e9bd;
+  text-decoration: none;
+}
+
+.pd-breadcrumb a:hover {
+  color: #ffffff;
+}
+
+/* ========================================
+   MAIN PROJECT IMAGE
+======================================== */
+
+.pd-main-image {
+  width: 100%;
+  height: clamp(350px, 42vw, 650px);
+
+  border-radius: 22px;
+
+  background: #1b1b1b;
+
+  overflow: hidden;
+}
+
+.pd-main-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ========================================
+   PROJECT INFORMATION
+======================================== */
+
+.pd-project-information {
+  padding: 45px 0 0;
+}
+
+.pd-info-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 30px;
+
+  padding-bottom: 40px;
+
+  border-bottom: 1px solid #333333;
+}
+
+.pd-info-item {
+  padding: 10px 25px;
+
+  border-left: 1px solid #383838;
+}
+
+.pd-info-item:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.pd-info-item > .pd-reveal-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pd-info-label {
+  color: #aaaaaa;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.pd-info-item strong {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* ========================================
+   PROJECT OVERVIEW SECTION
+======================================== */
+
+.pd-overview-section {
+  padding: 80px 0 50px;
+}
+
+/* SECTION MAIN HEADINGS */
+
+.project-details-page .pd-section-heading {
+  font-size: clamp(36px, 3.7vw, 58px);
+
+  font-weight: 600;
+
+  line-height: 1.2;
+  letter-spacing: -1.8px;
+
+  color: #ffffff;
+
+  margin: 0 0 28px;
+}
+
+.pd-project-name {
+  color: #00e9bd;
+
+  font-size: 23px;
+  font-weight: 500;
+
+  margin: 0 0 25px;
+}
+
+/* OVERVIEW PARAGRAPHS */
+
+.pd-overview-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pd-overview-text p,
+.pd-challenge-text p {
+  font-size: 17px;
+  font-weight: 400;
+
+  line-height: 1.9;
+
+  color: #aaaaaa;
+
+  margin: 0;
+}
+
+/* ========================================
+   PROJECT GALLERY
+======================================== */
+
+.pd-gallery {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 30px;
+
+  margin-top: 45px;
+}
+
+.pd-gallery-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  border-radius: 18px;
+  background: #202020;
+
+  overflow: hidden;
+}
+
+.pd-gallery-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.8s ease;
+}
+
+.pd-gallery-image:hover img {
+  transform: scale(1.06);
+}
+
+/* ========================================
+   CHALLENGE AND SOLUTION
+======================================== */
+
+.pd-challenge-section {
+  padding: 30px 0 90px;
+}
+
+.pd-challenge-text {
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+/* PROJECT FEATURES */
+
+.pd-feature-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  column-gap: 60px;
+  row-gap: 22px;
+
+  margin-top: 35px;
+}
+
+.pd-feature > .pd-reveal-inner {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  color: #ffffff;
+
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.pd-feature svg {
+  color: #00e9bd;
+
+  font-size: 21px;
+
+  flex-shrink: 0;
+}
+
+/* ========================================
+   TECHNOLOGY STACK SECTION
+======================================== */
+
+.pd-stack-section {
+  position: relative;
+
+  padding: 40px 0 65px;
+
+  background: #111111;
+
+  overflow: hidden;
+
+  border-top: 1px solid #262626;
+  border-bottom: 1px solid #262626;
+}
+
+.pd-stack-section .pd-section-label {
+  margin-bottom: 40px;
+}
+
+/* MARQUEE VIEWPORT */
+
+.pd-marquee {
+  position: relative;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  padding: 20px 0;
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+}
+
+/* CONTINUOUS RIGHT TO LEFT MOVEMENT */
+
+.pd-marquee-track {
+  display: flex;
+
+  width: max-content;
+
+  animation: pdTechnologyScroll 45s linear infinite;
+
+  will-change: transform;
+}
+
+/* BOTH GROUPS MUST HAVE THE SAME WIDTH */
+
+.pd-marquee-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  flex-shrink: 0;
+
+  min-width: 100vw;
+}
+
+/* INDIVIDUAL TECHNOLOGY */
+
+.pd-tech-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 17px;
+
+  padding: 15px 45px;
+
+  flex-shrink: 0;
+
+  font-size: clamp(24px, 2.6vw, 42px);
+  font-weight: 600;
+
+  color: #aaaaaa;
+
+  white-space: nowrap;
+
+  transition: color 0.4s ease;
+}
+
+/* TECHNOLOGY ICON */
+
+.pd-tech-icon {
+  color: #aaaaaa;
+
+  font-size: clamp(35px, 4vw, 60px);
+
+  flex-shrink: 0;
+
+  transition: color 0.4s ease;
+}
+
+.pd-tech-item:hover,
+.pd-tech-item:hover .pd-tech-icon {
+  color: #00e9bd;
+}
+
+/* PAUSE WHEN USER HOVERS */
+
+.pd-marquee:hover .pd-marquee-track {
+  animation-play-state: paused;
+}
+
+/* SEAMLESS MARQUEE ANIMATION */
+
+@keyframes pdTechnologyScroll {
+
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+
+}
+
+/* ========================================
+   PREVIOUS AND NEXT PROJECT NAVIGATION
+======================================== */
+
+.pd-project-navigation {
+  padding: 65px 0 80px;
+}
+
+.pd-navigation-inner {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 35px;
+
+  padding: 35px 0;
+
+  border-top: 1px solid #303030;
+  border-bottom: 1px solid #303030;
+}
+
+.pd-project-nav {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.pd-project-nav p {
+  font-size: 14px;
+  color: #aaaaaa;
+
+  margin: 0 0 7px;
+}
+
+.pd-project-nav h3 {
+  font-size: 20px;
+  font-weight: 500;
+
+  color: #ffffff;
+
+  margin: 0;
+}
+
+/* CIRCULAR NAVIGATION ARROWS */
+
+.pd-nav-circle {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 60px;
+  height: 60px;
+
+  flex-shrink: 0;
+
+  border: 1px solid #00e9bd;
+  border-radius: 50%;
+
+  color: #00e9bd;
+  font-size: 24px;
+
+  transition:
+    background 0.4s ease,
+    color 0.4s ease,
+    transform 0.4s ease;
+}
+
+.pd-project-nav:hover .pd-nav-circle {
+  background: #00e9bd;
+  color: #111111;
+
+  transform: scale(1.08);
+}
+
+.pd-next-project {
+  text-align: right;
+}
+
+.pd-all-projects {
+  color: #00e9bd;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  white-space: nowrap;
+
+  text-decoration: none;
+}
+
+.pd-all-projects:hover {
+  color: #ffffff;
+}
+
+.pd-demo-note {
+  color: #999999;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 25px 0 0;
+}
+
+/* ========================================
+   PROJECT NOT FOUND
+======================================== */
+
+.pd-not-found {
+  min-height: 100vh;
+
+  background: #111111;
+
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+}
+
+.pd-not-found a {
+  color: #00e9bd;
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1100px) {
+
+  .pd-container {
+    width: calc(100% - 70px);
+  }
+
+  .pd-hero {
+    padding: 140px 0 85px;
+  }
+
+  .pd-hero-heading {
+    font-size: clamp(70px, 10vw, 110px);
+  }
+
+  .pd-info-grid {
+    gap: 15px;
+  }
+
+  .pd-info-item {
+    padding: 10px 15px;
+  }
+
+  .pd-info-item strong {
+    font-size: 17px;
+  }
+
+  .pd-gallery {
+    gap: 20px;
+  }
+
+  .pd-tech-item {
+    padding: 15px 35px;
+  }
+
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+
+  .pd-container {
+    width: calc(100% - 36px);
+  }
+
+  .pd-hero {
+    padding: 120px 0 55px;
+  }
+
+  .pd-hero-inner {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 25px;
+  }
+
+  .pd-hero-heading {
+    font-size: clamp(48px, 12.5vw, 85px);
+    line-height: 1.08;
+
+    letter-spacing: -0.045em;
+  }
+
+  .pd-section-label {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .pd-section-label > .pd-reveal-inner {
+    gap: 12px;
+  }
+
+  .pd-breadcrumb {
+    font-size: 14px;
+
+    padding-bottom: 0;
+  }
+
+  .pd-main-image {
+    height: 280px;
+
+    border-radius: 12px;
+  }
+
+  /* PROJECT INFORMATION */
+
+  .pd-project-information {
+    padding-top: 25px;
+  }
+
+  .pd-info-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 25px 15px;
+
+    padding-bottom: 25px;
+  }
+
+  .pd-info-item {
+    padding: 5px 12px;
+  }
+
+  .pd-info-item:nth-child(odd) {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .pd-info-label {
+    font-size: 14px;
+  }
+
+  .pd-info-item strong {
+    font-size: 16px;
+  }
+
+  /* PROJECT OVERVIEW */
+
+  .pd-overview-section {
+    padding: 50px 0 35px;
+  }
+
+  .project-details-page .pd-section-heading {
+    font-size: 34px;
+
+    letter-spacing: -1px;
+
+    margin-bottom: 20px;
+  }
+
+  .pd-project-name {
+    font-size: 20px;
+  }
+
+  .pd-overview-text p,
+  .pd-challenge-text p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  /* GALLERY */
+
+  .pd-gallery {
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+
+    margin-top: 30px;
+  }
+
+  .pd-gallery-image {
+    border-radius: 12px;
+  }
+
+  /* CHALLENGE AND SOLUTION */
+
+  .pd-challenge-section {
+    padding: 15px 0 50px;
+  }
+
+  .pd-feature-grid {
+    grid-template-columns: 1fr;
+
+    gap: 17px;
+  }
+
+  .pd-feature > .pd-reveal-inner {
+    font-size: 15px;
+  }
+
+  /* TECHNOLOGY STACK */
+
+  .pd-stack-section {
+    padding: 30px 0 40px;
+  }
+
+  .pd-stack-section .pd-section-label {
+    margin-bottom: 20px;
+  }
+
+  .pd-tech-item {
+    padding: 10px 28px;
+
+    font-size: 26px;
+  }
+
+  .pd-tech-icon {
+    font-size: 38px;
+  }
+
+  /* PROJECT NAVIGATION */
+
+  .pd-project-navigation {
+    padding: 35px 0 50px;
+  }
+
+  .pd-navigation-inner {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 25px;
+  }
+
+  .pd-project-nav h3 {
+    font-size: 17px;
+  }
+
+  .pd-nav-circle {
+    width: 48px;
+    height: 48px;
+
+    font-size: 20px;
+  }
+
+  .pd-all-projects {
+    text-align: center;
+  }
+
+  .pd-next-project {
+    justify-content: flex-end;
+  }
+
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pd-reveal-inner {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .pd-marquee-track {
+    animation: none;
+    width: 100%;
+  }
+
+  .pd-marquee-group {
+    min-width: 0;
+    flex-wrap: wrap;
+    flex: 1;
+  }
+
+  .pd-marquee-group[aria-hidden="true"] {
+    display: none;
+  }
+
+}
+
+
+/* ========================================
+   STICKY PROJECT IMAGE SCROLLING EFFECT
+======================================== */
+
+/* IMPORTANT: ENABLE STICKY POSITIONING */
+
+.project-details-page {
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
+.project-details-page main {
+  overflow: visible;
+}
+
+/* STICKY IMAGE AND CONTENT CONTAINER */
+
+.project-details-page .pd-scroll-story {
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: visible;
+}
+
+/* ========================================
+   STATIONARY PROJECT IMAGE
+======================================== */
+
+.project-details-page .pd-sticky-image {
+  position: sticky;
+
+  top: 85px;
+
+  width: 100%;
+
+  height: clamp(350px, 42vw, 650px);
+
+  height: min(
+    clamp(350px, 42vw, 650px),
+    calc(100svh - 85px)
+  );
+
+  background: #111111;
+
+  border-radius: 22px;
+
+  overflow: hidden;
+
+  z-index: 0;
+}
+
+/* PROJECT BACKGROUND IMAGE */
+
+.project-details-page .pd-sticky-photo {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ========================================
+   TEXT SCROLLING ABOVE IMAGE
+======================================== */
+
+.project-details-page .pd-scrolling-content {
+  position: relative;
+
+  z-index: 2;
+
+  padding: 40px 50px 50px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(17, 17, 17, 0.78) 0%,
+    rgba(17, 17, 17, 0.88) 65%,
+    #111111 100%
+  );
+
+  border-radius: 18px 18px 0 0;
+}
+
+/* REMOVE EXTRA CONTAINER SPACING */
+
+.pd-scrolling-content .pd-container {
+  width: 100%;
+  max-width: none;
+
+  margin: 0 auto;
+}
+
+/* PROJECT INFORMATION */
+
+.project-details-page
+.pd-scrolling-content
+.pd-project-information {
+  position: relative;
+
+  padding: 15px 0 0;
+
+  background: transparent;
+}
+
+/* INFORMATION GRID */
+
+.pd-scrolling-content .pd-info-grid {
+  border-bottom: 1px solid
+    rgba(255, 255, 255, 0.2);
+
+  padding-bottom: 40px;
+}
+
+/* INFORMATION LABEL */
+
+.pd-scrolling-content .pd-info-label {
+  color: #cccccc;
+}
+
+/* INFORMATION VALUE */
+
+.pd-scrolling-content .pd-info-item strong {
+  color: #ffffff;
+}
+
+/* ========================================
+   PROJECT OVERVIEW TEXT
+======================================== */
+
+.project-details-page
+.pd-scrolling-content
+.pd-overview-section {
+  position: relative;
+
+  padding: 65px 0 30px;
+
+  background: transparent;
+}
+
+/* PROJECT OVERVIEW HEADING */
+
+.pd-scrolling-content .pd-section-heading {
+  color: #ffffff;
+
+  opacity: 1;
+  visibility: visible;
+}
+
+/* PROJECT NAME */
+
+.pd-scrolling-content .pd-project-name {
+  color: #00e9bd;
+}
+
+/* PROJECT DESCRIPTION */
+
+.pd-scrolling-content .pd-overview-text p {
+  color: #dddddd;
+
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   BLACK BACKGROUND CHALLENGE SECTION
+======================================== */
+
+.project-details-page .pd-challenge-section {
+  position: relative;
+
+  z-index: 3;
+
+  background: #111111;
+
+  padding-top: 70px;
+  padding-bottom: 90px;
+
+  margin-top: -1px;
+}
+
+/* CHALLENGE TEXT */
+
+.project-details-page
+.pd-challenge-section
+.pd-section-heading {
+  color: #ffffff;
+}
+
+/* ========================================
+   TECHNOLOGY STACK BACKGROUND
+======================================== */
+
+.project-details-page .pd-stack-section {
+  position: relative;
+
+  z-index: 3;
+
+  background: #111111;
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+
+  .project-details-page .pd-sticky-image {
+    top: 80px;
+    height: min(450px, calc(100svh - 80px));
+  }
+
+  .project-details-page .pd-scrolling-content {
+    padding: 30px 25px;
+  }
+
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+
+  .project-details-page .pd-sticky-image {
+    top: 75px;
+
+    height: min(350px, calc(100svh - 75px));
+
+    border-radius: 12px;
+  }
+
+  .project-details-page .pd-scrolling-content {
+    padding: 25px 18px;
+
+    border-radius: 12px 12px 0 0;
+  }
+
+  .pd-scrolling-content .pd-overview-text p {
+    font-size: 15px;
+
+    line-height: 1.8;
+  }
+
+  .project-details-page
+  .pd-scrolling-content
+  .pd-overview-section {
+    padding: 40px 0 20px;
+  }
+
+  .project-details-page .pd-challenge-section {
+    padding-top: 45px;
+    padding-bottom: 55px;
+  }
+
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .project-details-page .pd-sticky-image {
+    position: relative;
+    top: auto;
+  }
+
+}
+
+/* PROJECT INFORMATION LABEL COLORS */
+
+.project-details-page .pd-info-item .pd-info-label {
+  color: #00e9bd;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* PROJECT INFORMATION VALUES */
+
+.project-details-page .pd-info-item strong {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+  .project-details-page .pd-info-item .pd-info-label {
+    font-size: 14px;
+  }
+
+  .project-details-page .pd-info-item strong {
+    font-size: 16px;
+  }
+}
+/* PROJECT DETAILS - FULL COLOUR IMAGES */
+
+.project-details-page .pd-sticky-photo,
+.project-details-page .pd-gallery-image img {
+  filter: none !important;
+}
+
+/* ========================================
+   PROJECT 4 - PORTFOLIO IMAGE VISIBILITY
+======================================== */
+
+.project-details-page[data-project="project4"]
+.pd-sticky-image {
+  background: #111111;
+  overflow: hidden;
+}
+
+/* DISPLAY COMPLETE PORTFOLIO IMAGE */
+
+.project-details-page[data-project="project4"]
+.pd-sticky-photo {
+  display: block;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  object-fit: contain !important;
+  object-position: center top !important;
+
+  transform: none !important;
+
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+/* FIX PORTFOLIO GALLERY IMAGE */
+
+.project-details-page[data-project="project4"]
+.pd-gallery-image:first-child img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain !important;
+  object-position: center top !important;
+
+  transform: none !important;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  .project-details-page[data-project="project4"]
+  .pd-sticky-photo {
+    height: auto !important;
+    object-fit: contain !important;
+  }
+}
+/* ========================================
+   REMOVE EXTRA GREY IMAGE SPACE
+   PORTFOLIO PROJECT
+======================================== */
+
+.project-details-page[data-project="project4"]
+.pd-gallery-image:first-child {
+  height: auto !important;
+  min-height: 0 !important;
+
+  aspect-ratio: auto !important;
+
+  background: transparent !important;
+
+  padding: 0 !important;
+
+  align-self: start;
+
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* FIT FRAME TO ACTUAL IMAGE */
+
+.project-details-page[data-project="project4"]
+.pd-gallery-image:first-child img {
+  display: block;
+
+  width: 100% !important;
+  height: auto !important;
+
+  object-fit: contain !important;
+  object-position: center top !important;
+
+  transform: none !important;
+
+  background: transparent !important;
+}

@@ -1,0 +1,816 @@
+/* ==========================================
+   TECHNICAL SKILLS SECTION
+========================================== */
+
+.tks-section {
+  width: 100%;
+  padding: 65px 0;
+
+  background: #111111;
+  color: #ffffff;
+
+  overflow: hidden;
+  scroll-margin-top: 85px;
+}
+
+.tks-section * {
+  box-sizing: border-box;
+}
+
+.tks-container {
+  width: 86%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   TWO COLUMN LAYOUT
+========================================== */
+
+.tks-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 42%)
+    minmax(0, 1fr);
+
+  gap: clamp(35px, 5vw, 85px);
+
+  align-items: center;
+}
+
+.tks-left,
+.tks-right {
+  min-width: 0;
+}
+
+/* ==========================================
+   LEFT SIDE HEADING
+========================================== */
+
+.tks-label {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+
+  margin-bottom: 18px;
+}
+
+.tks-label span {
+  color: #00e9bd;
+  font-size: 22px;
+}
+
+.tks-heading {
+  color: #ffffff;
+
+  font-size: clamp(30px, 3.3vw, 55px);
+  font-weight: 700;
+
+  line-height: 1.14;
+  letter-spacing: -1.8px;
+
+  margin: 0 0 20px;
+}
+
+.tks-heading span {
+  color: #00e9bd;
+}
+
+.tks-description {
+  color: #aaaaaa;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  margin: 0 0 12px;
+}
+
+/* ==========================================
+   PYTHON FULL STACK AND API TESTING
+========================================== */
+
+.tks-feature-group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin-top: 24px;
+}
+
+.tks-feature {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 18px;
+
+  padding: 20px;
+
+  background: #1a1a1a;
+
+  border: 1px solid #303030;
+  border-radius: 10px;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.tks-feature:hover {
+  background: #1d1d1d;
+  border-color: #00e9bd;
+
+  transform: translateX(4px);
+}
+
+.tks-feature-icon {
+  width: 38px;
+  height: 38px;
+
+  color: #00e9bd;
+
+  flex-shrink: 0;
+}
+
+.tks-feature h3 {
+  color: #ffffff;
+
+  font-size: 20px;
+  font-weight: 600;
+
+  margin: 0 0 7px;
+}
+
+.tks-feature p {
+  color: #aaaaaa;
+
+  font-size: 13px;
+  line-height: 1.7;
+
+  margin: 0;
+}
+
+/* ==========================================
+   RIGHT SIDE CAROUSEL
+========================================== */
+
+.tks-panel {
+  width: 100%;
+
+  background: transparent;
+
+  border: 1px solid #333333;
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.tks-panel:hover {
+  border-color: rgba(0, 233, 189, 0.35);
+
+  box-shadow:
+    0 0 30px rgba(0, 233, 189, 0.04);
+}
+
+/* ==========================================
+   CAROUSEL HEADER
+========================================== */
+
+.tks-panel-header {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 20px 24px;
+
+  border-bottom: 1px solid #333333;
+}
+
+.tks-panel-header > svg {
+  font-size: 18px;
+
+  color: #00e9bd;
+
+  flex-shrink: 0;
+}
+
+.tks-panel-header > span:not(.tks-status-dot) {
+  color: #b0b0b0;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 1px;
+}
+
+.tks-status-dot {
+  width: 7px;
+  height: 7px;
+
+  margin-left: auto;
+
+  flex-shrink: 0;
+
+  background: #00e9bd;
+  border-radius: 50%;
+
+  box-shadow: 0 0 12px rgba(0, 233, 189, 0.5);
+}
+
+/* ==========================================
+   CAROUSEL SLIDE BODY
+========================================== */
+
+.tks-panel-body {
+  min-height: 415px;
+
+  padding: 24px 28px 28px;
+
+  cursor: pointer;
+}
+
+.tks-panel-body:focus-visible {
+  outline: 1px solid #00e9bd;
+  outline-offset: -4px;
+}
+
+.tks-slide-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  min-height: 60px;
+
+  margin-bottom: 20px;
+}
+
+.tks-slide-heading h3 {
+  color: #ffffff;
+
+  font-size: clamp(22px, 2.1vw, 30px);
+  font-weight: 600;
+
+  line-height: 1.3;
+
+  margin: 0;
+}
+
+/* ==========================================
+   INVISIBLE BACKGROUND NUMBERS
+========================================== */
+
+.tks-slide-number {
+  font-size: 60px;
+  font-weight: 700;
+
+  line-height: 1;
+
+  color: transparent;
+
+  -webkit-text-stroke: 1px #444444;
+
+  flex-shrink: 0;
+
+  user-select: none;
+}
+
+/* ==========================================
+   TECHNOLOGY ICON GRID
+========================================== */
+
+.tks-skill-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  align-items: start;
+  justify-items: center;
+
+  gap: 24px 15px;
+}
+
+/* INDIVIDUAL TECHNOLOGY */
+
+.tks-skill {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  text-align: center;
+
+  gap: 12px;
+
+  min-width: 0;
+  width: 100%;
+
+  padding: 8px 3px;
+
+  user-select: none;
+}
+
+/* ==========================================
+   TECHNOLOGY PICTURES
+========================================== */
+
+.tks-picture {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  width: 65px;
+  height: 65px;
+
+  flex-shrink: 0;
+
+  border-radius: 9px;
+
+  transition:
+    transform 0.35s ease,
+    filter 0.35s ease;
+}
+
+/* CUSTOM SVG AND REACT ICONS */
+
+.tks-picture > svg {
+  display: block;
+
+  width: 50px;
+  height: 50px;
+
+  filter: drop-shadow(
+    0 4px 5px rgba(0, 0, 0, 0.25)
+  );
+}
+
+/* ORIGINAL BRAND LOGOS */
+
+.tks-brand-logo {
+  width: 52px;
+  height: 52px;
+
+  object-fit: contain;
+
+  user-select: none;
+  pointer-events: none;
+}
+
+/* LIGHT BACKGROUND FOR DARK LOGOS */
+
+.tks-picture-light {
+  background: #e9eeeb;
+  padding: 10px;
+}
+
+.tks-picture-light .tks-brand-logo {
+  width: 45px;
+  height: 45px;
+}
+
+/* KEEP FALLBACK VISIBLE WHILE LOADING */
+
+.tks-logo-hidden {
+  position: absolute;
+  opacity: 0;
+}
+
+/* TECHNOLOGY LOGO HOVER ANIMATION */
+
+.tks-skill:hover .tks-picture {
+  transform: translateY(-5px) scale(1.07);
+
+  filter: drop-shadow(
+    0 0 10px rgba(0, 233, 189, 0.15)
+  );
+}
+
+/* TECHNOLOGY NAME */
+
+.tks-skill-name {
+  color: #eeeeee;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  line-height: 1.45;
+
+  overflow-wrap: anywhere;
+
+  transition: color 0.3s ease;
+}
+
+.tks-skill:hover .tks-skill-name {
+  color: #00e9bd;
+}
+
+/* ==========================================
+   TEN SECOND PROGRESS BAR
+========================================== */
+
+.tks-progress {
+  width: 100%;
+  height: 2px;
+
+  background: #333333;
+
+  overflow: hidden;
+}
+
+.tks-progress-fill {
+  width: 0;
+  height: 100%;
+
+  background: #00e9bd;
+
+  animation:
+    tksProgressAnimation 10s linear forwards;
+}
+
+@keyframes tksProgressAnimation {
+  from {
+    width: 0%;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   CAROUSEL FOOTER
+========================================== */
+
+.tks-panel-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  padding: 16px 22px;
+
+  border-top: 1px solid #303030;
+}
+
+/* SLIDE COUNTER */
+
+.tks-counter {
+  color: #aaaaaa;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  white-space: nowrap;
+}
+
+/* ==========================================
+   CAROUSEL DOTS
+========================================== */
+
+.tks-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 2px;
+}
+
+.tks-dot {
+  position: relative;
+
+  width: 15px;
+  height: 26px;
+
+  padding: 0;
+
+  background: transparent;
+  border: none;
+
+  cursor: pointer;
+}
+
+.tks-dot::after {
+  content: "";
+
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  width: 6px;
+  height: 6px;
+
+  background: #555555;
+  border-radius: 10px;
+
+  transform: translate(-50%, -50%);
+
+  transition:
+    width 0.3s ease,
+    background 0.3s ease;
+}
+
+.tks-dot.active::after {
+  width: 15px;
+
+  background: #00e9bd;
+
+  box-shadow:
+    0 0 8px rgba(0, 233, 189, 0.3);
+}
+
+.tks-dot:hover::after {
+  background: #00e9bd;
+}
+
+/* ==========================================
+   PREVIOUS, PAUSE AND NEXT BUTTONS
+========================================== */
+
+.tks-navigation {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+}
+
+.tks-nav-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  padding: 0;
+
+  color: #00e9bd;
+
+  background: #242424;
+
+  border: 1px solid #404040;
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.tks-nav-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.tks-nav-button:hover {
+  color: #111111;
+
+  background: #00e9bd;
+  border-color: #00e9bd;
+}
+
+.tks-nav-button:focus-visible,
+.tks-dot:focus-visible {
+  outline: 1px solid #00e9bd;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   BOTTOM CAROUSEL INFORMATION
+========================================== */
+
+.tks-hint {
+  color: #888888;
+
+  font-size: 11px;
+
+  text-align: center;
+
+  margin: 15px 0 0;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+
+  .tks-container {
+    width: 90%;
+  }
+
+  .tks-layout {
+    grid-template-columns:
+      minmax(0, 40%)
+      minmax(0, 1fr);
+
+    gap: 30px;
+  }
+
+  .tks-heading {
+    font-size: 36px;
+  }
+
+  .tks-panel-body {
+    padding: 20px;
+  }
+
+  .tks-picture {
+    width: 58px;
+    height: 58px;
+  }
+
+  .tks-brand-logo,
+  .tks-picture > svg {
+    width: 46px;
+    height: 46px;
+  }
+
+  .tks-skill-name {
+    font-size: 12px;
+  }
+
+  .tks-feature {
+    padding: 15px;
+  }
+
+  .tks-slide-number {
+    font-size: 45px;
+  }
+
+  .tks-panel-footer {
+    padding: 12px;
+    gap: 6px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .tks-section {
+    padding: 40px 0;
+  }
+
+  .tks-container {
+    width: 90%;
+  }
+
+  .tks-layout {
+    grid-template-columns: 1fr;
+
+    gap: 35px;
+  }
+
+  .tks-heading {
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+
+  .tks-description {
+    font-size: 14px;
+  }
+
+  .tks-feature h3 {
+    font-size: 18px;
+  }
+
+  .tks-feature-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .tks-panel-body {
+    min-height: 400px;
+
+    padding: 18px 14px;
+  }
+
+  .tks-panel-header {
+    padding: 16px;
+  }
+
+  .tks-panel-header > span:not(.tks-status-dot) {
+    font-size: 10px;
+  }
+
+  .tks-slide-heading h3 {
+    font-size: 22px;
+  }
+
+  .tks-skill-grid {
+    gap: 18px 8px;
+  }
+
+  .tks-picture {
+    width: 50px;
+    height: 50px;
+  }
+
+  .tks-picture > svg,
+  .tks-brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .tks-picture-light .tks-brand-logo {
+    width: 35px;
+    height: 35px;
+  }
+
+  .tks-skill-name {
+    font-size: 12px;
+  }
+
+  .tks-navigation {
+    gap: 5px;
+  }
+
+  .tks-nav-button {
+    width: 28px;
+    height: 28px;
+  }
+
+  .tks-counter {
+    font-size: 11px;
+  }
+
+}
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 370px) {
+
+  .tks-panel-footer {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .tks-heading {
+    font-size: 31px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .tks-section * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .tks-feature:hover,
+  .tks-skill:hover .tks-picture {
+    transform: none;
+  }
+
+}
+/* CAROUSEL BACKGROUND MATCHING WEBSITE */
+
+.tks-panel {
+  background: transparent;
+  border: 1px solid #292929;
+}
+
+.tks-panel-header,
+.tks-panel-body,
+.tks-panel-footer {
+  background: transparent;
+}
+
+.tks-nav-button {
+  background: transparent;
+  border: 1px solid #333333;
+}
+
+.tks-nav-button:hover {
+  background: #00e9bd;
+  color: #111111;
+}

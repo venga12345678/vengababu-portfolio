@@ -1,0 +1,134 @@
+/* ==========================================
+   GLOBAL CIRCULAR SCROLL PROGRESS BUTTON
+========================================== */
+
+.scroll-progress-btn {
+  position: fixed;
+
+  right: 25px;
+  bottom: 25px;
+
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #171717;
+  color: #ffffff;
+
+  border: 1px solid #333333;
+  border-radius: 50%;
+
+  padding: 0;
+
+  cursor: pointer;
+
+  z-index: 9999;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* OUTER CIRCLE */
+
+.scroll-progress-ring {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  transform: rotate(-90deg);
+
+  pointer-events: none;
+}
+
+/* EMPTY PROGRESS TRACK */
+
+.scroll-progress-track {
+  fill: none;
+
+  stroke: #393939;
+  stroke-width: 2.5;
+}
+
+/* ACTIVE PROGRESS BORDER */
+
+.scroll-progress-fill {
+  fill: none;
+
+  stroke: #00e9bd;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+
+  transition: stroke-dashoffset 0.12s linear;
+}
+
+/* CENTER ARROW */
+
+.scroll-progress-arrow {
+  width: 23px;
+  height: 23px;
+
+  color: #ffffff;
+
+  transition: transform 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.scroll-progress-btn:hover {
+  background: #202020;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 0 15px rgba(0, 233, 189, 0.15);
+}
+
+.scroll-progress-btn:hover .scroll-progress-arrow {
+  color: #00e9bd;
+
+  transform: translateY(-2px);
+}
+
+.scroll-progress-btn:focus-visible {
+  outline: 2px solid #00e9bd;
+  outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .scroll-progress-btn {
+    right: 15px;
+    bottom: 18px;
+
+    width: 45px;
+    height: 45px;
+  }
+
+  .scroll-progress-arrow {
+    width: 20px;
+    height: 20px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .scroll-progress-btn,
+  .scroll-progress-fill,
+  .scroll-progress-arrow {
+    transition: none;
+  }
+
+}

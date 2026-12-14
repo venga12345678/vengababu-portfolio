@@ -1,0 +1,571 @@
+
+/* ==========================================
+   EDUCATIONAL BACKGROUND
+========================================== */
+
+.edu-section {
+  width: 100%;
+  padding: 55px 0;
+
+  background: #111111;
+  color: #ffffff;
+
+  overflow: hidden;
+  scroll-margin-top: 85px;
+}
+
+.edu-container {
+  width: 88%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   MAIN TWO COLUMN LAYOUT
+========================================== */
+
+.edu-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 30%)
+    minmax(0, 1fr);
+
+  gap: clamp(45px, 5vw, 80px);
+
+  align-items: center;
+}
+
+.edu-left {
+  min-width: 0;
+}
+
+/* ==========================================
+   LEFT SIDE HEADING
+========================================== */
+
+.edu-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.edu-label span {
+  color: #00e9bd;
+  font-size: 22px;
+}
+
+.edu-heading h2 {
+  font-size: clamp(35px, 3.6vw, 60px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -2px;
+
+  margin: 15px 0 18px;
+}
+
+.edu-heading h2 span {
+  color: #00e9bd;
+}
+
+.edu-heading p {
+  color: #aaaaaa;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 400px;
+}
+
+/* ==========================================
+   SINGLE GRADUATION CAP
+========================================== */
+
+.edu-illustration {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 25px;
+  gap: 8px;
+}
+
+.edu-graduation-icon {
+  display: block;
+  width: 100%;
+  max-width: 265px;
+
+  filter: drop-shadow(
+    0 0 15px rgba(0, 233, 189, 0.12)
+  );
+
+  transition: transform 0.5s ease;
+}
+
+.edu-illustration:hover .edu-graduation-icon {
+  transform: translateY(-5px);
+}
+
+.edu-illustration-text {
+  color: #aaaaaa;
+
+  font-size: 11px;
+  letter-spacing: 3px;
+
+  text-align: center;
+}
+
+/* ==========================================
+   EDUCATION ZIGZAG TIMELINE
+========================================== */
+
+.edu-timeline {
+  display: flex;
+  flex-direction: column;
+
+  gap: 22px;
+
+  min-width: 0;
+
+  padding: 12px 0 0 25px;
+}
+
+.edu-row {
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  width: 86%;
+  min-width: 0;
+
+  gap: 18px;
+}
+
+/* FIRST AND THIRD - LEFT ALIGNED DETAILS */
+
+.edu-row-right {
+  align-self: flex-start;
+  flex-direction: row;
+}
+
+/* SECOND AND FOURTH - RIGHT ALIGNED DETAILS */
+
+.edu-row-left {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+/* ==========================================
+   EDUCATION DETAILS
+========================================== */
+
+.edu-item {
+  position: relative;
+
+  isolation: isolate;
+
+  flex: 1;
+  min-width: 0;
+  min-height: 88px;
+
+  padding: 6px 0 6px 20px;
+
+  border: none;
+  background: transparent;
+}
+
+/* GREEN VERTICAL LINE */
+
+.edu-item::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+  left: 0;
+
+  width: 1px;
+
+  background: #00e9bd;
+  z-index: 1;
+}
+
+/* ==========================================
+   INVISIBLE BACKGROUND NUMBERS
+========================================== */
+
+.edu-number {
+  position: absolute;
+
+  top: -22px;
+  left: -32px;
+  right: auto;
+
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 1;
+
+  color: transparent;
+
+  -webkit-text-stroke: 1px #292929;
+
+  pointer-events: none;
+
+  z-index: 0;
+
+  transition: -webkit-text-stroke 0.4s ease;
+}
+
+.edu-item:hover .edu-number {
+  -webkit-text-stroke:
+    1px rgba(0, 233, 189, 0.25);
+}
+
+/* TEXT ABOVE BACKGROUND NUMBER */
+
+.edu-year,
+.edu-item h3,
+.edu-meta {
+  position: relative;
+  z-index: 2;
+}
+
+/* EDUCATION YEAR */
+
+.edu-year {
+  display: block;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #00e9bd;
+
+  margin-bottom: 5px;
+}
+
+/* QUALIFICATION TITLE */
+
+.edu-item h3 {
+  font-size: clamp(17px, 1.4vw, 23px);
+  font-weight: 600;
+
+  line-height: 1.4;
+
+  color: #ffffff;
+
+  margin: 0 0 7px;
+}
+
+/* UNIVERSITY AND SCORE */
+
+.edu-meta {
+  display: flex;
+
+  flex-wrap: wrap;
+  align-items: center;
+
+  gap: 6px 12px;
+}
+
+.edu-university {
+  color: #aaaaaa;
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.edu-university:hover {
+  color: #00e9bd;
+}
+
+/* ==========================================
+   SMALL CGPA LABEL
+========================================== */
+
+.edu-cgpa {
+  display: inline-block;
+
+  color: #00e9bd;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  padding: 4px 12px;
+
+  border: 1px solid #00e9bd;
+  border-radius: 25px;
+
+  white-space: nowrap;
+
+  transition:
+    background 0.4s ease,
+    color 0.4s ease;
+}
+
+.edu-item:hover .edu-cgpa {
+  background: #00e9bd;
+  color: #111111;
+}
+
+/* ==========================================
+   SMALL EDUCATIONAL LOGO AND GREEN LINE
+========================================== */
+
+.edu-navigation {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  gap: 12px;
+}
+
+/* FIRST AND THIRD LOGOS ON RIGHT */
+
+.edu-row-right .edu-navigation {
+  flex-direction: row;
+}
+
+/* SECOND AND FOURTH LOGOS ON LEFT */
+
+.edu-row-left .edu-navigation {
+  flex-direction: row-reverse;
+}
+
+/* GREEN HORIZONTAL CONNECTING LINE */
+
+.edu-connector {
+  display: block;
+
+  width: clamp(30px, 4vw, 65px);
+  height: 1px;
+
+  background: #00e9bd;
+
+  opacity: 0.75;
+
+  transition: opacity 0.4s ease;
+}
+
+.edu-row:hover .edu-connector {
+  opacity: 1;
+}
+
+/* CLICKABLE LOGO */
+
+.edu-institution-link {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  width: 48px;
+  min-height: 55px;
+
+  color: #00e9bd;
+
+  text-decoration: none;
+}
+
+/* SMALL EDUCATIONAL LOGO */
+
+.edu-small-logo {
+  font-size: 32px;
+  color: #00e9bd;
+
+  opacity: 0.8;
+
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+}
+
+/* VERY SMALL NAVIGATION ARROW */
+
+.edu-small-arrow {
+  width: 12px;
+  height: 12px;
+
+  color: #00e9bd;
+
+  stroke-width: 1.8;
+
+  transition: transform 0.4s ease;
+}
+
+/* LOGO HOVER ANIMATION */
+
+.edu-institution-link:hover .edu-small-logo {
+  transform: translateY(-3px);
+  opacity: 1;
+}
+
+.edu-institution-link:hover .edu-small-arrow {
+  transform: translate(2px, -2px);
+}
+
+.edu-institution-link:focus-visible,
+.edu-university:focus-visible {
+  outline: 1px solid #00e9bd;
+  outline-offset: 5px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+
+  .edu-grid {
+    grid-template-columns:
+      minmax(0, 28%)
+      minmax(0, 1fr);
+
+    gap: 40px;
+  }
+
+  .edu-row {
+    width: 92%;
+    gap: 12px;
+  }
+
+  .edu-connector {
+    width: 28px;
+  }
+
+  .edu-small-logo {
+    font-size: 27px;
+  }
+
+  .edu-heading h2 {
+    font-size: 38px;
+  }
+
+  .edu-number {
+    font-size: 62px;
+    left: -27px;
+    top: -15px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .edu-section {
+    padding: 40px 0;
+  }
+
+  .edu-container {
+    width: 90%;
+  }
+
+  .edu-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .edu-heading h2 {
+    font-size: 38px;
+  }
+
+  .edu-graduation-icon {
+    max-width: 180px;
+  }
+
+  .edu-illustration {
+    margin-top: 10px;
+  }
+
+  .edu-timeline {
+    padding-left: 15px;
+    gap: 24px;
+  }
+
+  .edu-row {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .edu-item {
+    padding-left: 15px;
+  }
+
+  .edu-item h3 {
+    font-size: 18px;
+  }
+
+  .edu-number {
+    font-size: 52px;
+    left: -20px;
+    top: -12px;
+  }
+
+  .edu-navigation {
+    gap: 5px;
+  }
+
+  .edu-connector {
+    width: 18px;
+  }
+
+  .edu-institution-link {
+    width: 35px;
+  }
+
+  .edu-small-logo {
+    font-size: 24px;
+  }
+
+  .edu-small-arrow {
+    width: 10px;
+    height: 10px;
+  }
+
+  .edu-university {
+    font-size: 12px;
+  }
+
+  .edu-cgpa {
+    font-size: 10px;
+    padding: 4px 9px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .edu-section *,
+  .edu-section *::before {
+    transition: none !important;
+  }
+
+  .edu-illustration:hover .edu-graduation-icon,
+  .edu-institution-link:hover .edu-small-logo,
+  .edu-institution-link:hover .edu-small-arrow {
+    transform: none;
+  }
+
+}

@@ -1,0 +1,165 @@
+/* ==========================================
+   MY PROJECTS PAGE
+========================================== */
+
+.my-projects-page {
+  width: 100%;
+  min-height: 100vh;
+
+  background: #111111;
+  color: #ffffff;
+
+  overflow: hidden;
+}
+
+/* ==========================================
+   PROJECTS HERO SECTION
+========================================== */
+
+.mp-hero {
+  padding: 150px 0 70px;
+
+  background: #111111;
+
+  border-bottom: 1px solid #292929;
+}
+
+.mp-hero-inner {
+  display: flex;
+
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 25px;
+}
+
+/* ==========================================
+   ANIMATED PROJECTS HEADING
+========================================== */
+
+.mp-heading {
+  display: flex;
+  flex-wrap: wrap;
+
+  column-gap: 20px;
+
+  font-size: clamp(55px, 8vw, 130px);
+  font-weight: 700;
+
+  line-height: 1.1;
+  letter-spacing: -5px;
+
+  margin: 25px 0 0;
+
+  color: #ffffff;
+}
+
+.mp-heading-mask {
+  display: inline-block;
+  overflow: hidden;
+}
+
+.mp-heading-mask > span {
+  display: inline-block;
+}
+
+.mp-heading-mask:last-child > span {
+  color: #00e9bd;
+}
+
+/* ==========================================
+   BREADCRUMB
+========================================== */
+
+.mp-breadcrumb {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  font-size: 15px;
+
+  white-space: nowrap;
+
+  padding-bottom: 15px;
+}
+
+.mp-breadcrumb a {
+  color: #aaaaaa;
+
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.mp-breadcrumb a:hover {
+  color: #00e9bd;
+}
+
+.mp-breadcrumb > span:last-child {
+  color: #00e9bd;
+}
+
+/* ==========================================
+   PROJECT SECTION SPACING
+========================================== */
+
+.my-projects-page #portfolio {
+  padding-top: 65px;
+  padding-bottom: 80px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1024px) {
+
+  .mp-hero {
+    padding: 130px 0 50px;
+  }
+
+  .mp-heading {
+    font-size: 85px;
+    letter-spacing: -3px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .mp-hero {
+    padding: 110px 0 40px;
+  }
+
+  .mp-hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mp-heading {
+    font-size: 55px;
+
+    letter-spacing: -2px;
+    column-gap: 12px;
+  }
+
+  .mp-breadcrumb {
+    font-size: 13px;
+    padding-bottom: 0;
+  }
+
+  .my-projects-page #portfolio {
+    padding-top: 40px;
+    padding-bottom: 50px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .mp-breadcrumb a {
+    transition: none;
+  }
+
+}
